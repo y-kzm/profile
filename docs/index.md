@@ -67,6 +67,10 @@ about_groups:
 
 events:
   - year: "2026.11"
+    name: "Internet Week 2026"
+    role: "一般参加・NOC (L2/L3 Leader)"
+    url: "https://internetweek.jp/2026/"
+  - year: "2026.11"
     name: "ITRC meet60 @いこいの村　能登半島"
     role: "一般参加"
     url: "https://www.itrc.net/meet/60-cfp/"
@@ -265,6 +269,11 @@ talks:
   #  url: ""
 
 publications:
+  - year: "2026.12"
+    title: "Host-Based Policy Routing Framework for IPv6 Site Multihoming Without End-Host Modifications"
+    url: "https://doi.org/10.3390/electronics15235641"
+    authors: "Kazuma Yokoo, Tohru Kondo, Hidenobu Watanabe, Kaori Maeda, Reiji Aibara"
+    venue: "MDPI Electronics 2026, 15, 5641. https://doi.org/10.3390/electronics15235641"
   - year: "2026.7"
     title: "Lightweight Topology Visualization for Thread Mesh Networks via Passive Measurement"
     url: "https://ieeexplore.ieee.org/abstract/document/11676864"
